@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио — Веб-разработка</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Навигация (Flex) -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-4">
+      <a href="#hero" class="text-lg font-bold tracking-tight text-white">dev.portfolio</a>
+      <nav class="flex flex-wrap items-center gap-4 text-sm text-slate-300 sm:gap-6">
+        <a href="#about" class="hover:text-indigo-400 transition">Обо мне</a>
+        <a href="#skills" class="hover:text-indigo-400 transition">Навыки</a>
+        <a href="#projects" class="hover:text-indigo-400 transition">Проекты</a>
+        <a href="#contacts" class="rounded-lg bg-indigo-600 px-3.5 py-1.5 font-medium text-white hover:bg-indigo-500 transition">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section id="hero" class="mx-auto flex max-w-5xl flex-col items-start justify-between gap-8 px-4 py-16 md:flex-row md:items-center md:py-24">
+      <div class="max-w-xl space-y-5">
+        <span class="inline-block rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-300">
+          Frontend &amp; UI
+        </span>
+        <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
+          Собираю понятные и быстрые веб-интерфейсы
+        </h1>
+        <p class="text-base leading-relaxed text-slate-400 sm:text-lg">
+          Верстаю адаптивные страницы с акцентом на чистую структуру, аккуратную сетку и удобство на любом экране.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#projects" class="rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-500 transition">
+            Смотреть проекты
+          </a>
+          <a href="#contacts" class="rounded-xl border border-slate-700 px-5 py-3 text-sm font-semibold text-slate-200 hover:border-slate-500 hover:bg-slate-900 transition">
+            Связаться
+          </a>
+        </div>
+      </div>
+
+      <div class="flex h-48 w-full shrink-0 items-center justify-center rounded-2xl border border-slate-800 bg-gradient-to-br from-indigo-500/20 via-slate-900 to-emerald-500/10 p-6 sm:h-56 md:w-72">
+        <div class="text-center">
+          <p class="text-xs uppercase tracking-widest text-slate-400">Фокус</p>
+          <p class="mt-2 text-2xl font-bold text-white">Flex + Grid</p>
+          <p class="mt-1 text-sm text-indigo-300">Mobile-first адаптив</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Обо мне -->
+    <section id="about" class="border-t border-slate-800/70 bg-slate-900/40">
+      <div class="mx-auto max-w-5xl px-4 py-16">
+        <h2 class="text-2xl font-bold text-white sm:text-3xl">Обо мне</h2>
+        <div class="mt-6 grid gap-6 md:grid-cols-3">
+          <p class="leading-relaxed text-slate-300 md:col-span-2">
+            Учусь веб-разработке и люблю доводить макеты до аккуратного рабочего результата. Разбираюсь в том, как элементы ведут себя при изменении ширины экрана, и стараюсь не усложнять верстку лишними костылями.
+          </p>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900 p-5">
+            <p class="text-sm font-semibold text-white">Подход к работе</p>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Сначала проверяю логику и сетку на узком экране, затем расширяю композицию на десктоп.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Навыки (Grid) -->
+    <section id="skills" class="border-t border-slate-800/70">
+      <div class="mx-auto max-w-5xl px-4 py-16">
+        <h2 class="text-2xl font-bold text-white sm:text-3xl">Навыки</h2>
+        <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-white">HTML5 &amp; Семантика</h3>
+            <p class="mt-2 text-sm text-slate-400">Логичные теги, доступность и валидная структура документа.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-white">CSS Flexbox &amp; Grid</h3>
+            <p class="mt-2 text-sm text-slate-400">Выравнивание строк и панелей через Flex, двумерные сетки через Grid.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-white">Tailwind CSS</h3>
+            <p class="mt-2 text-sm text-slate-400">Быстрая сборка интерфейсов и адаптивные брейкпоинты (`sm`, `md`, `lg`).</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+            <h3 class="font-semibold text-white">Адаптивность</h3>
+            <p class="mt-2 text-sm text-slate-400">Корректное отображение на смартфонах, планшетах и ноутбуках.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Проекты (Grid) -->
+    <section id="projects" class="border-t border-slate-800/70 bg-slate-900/40">
+      <div class="mx-auto max-w-5xl px-4 py-16">
+        <h2 class="text-2xl font-bold text-white sm:text-3xl">Проекты</h2>
+        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900 p-6">
+            <div>
+              <span class="text-xs font-medium text-indigo-400">Лендинг</span>
+              <h3 class="mt-2 text-lg font-bold text-white">Каталог снаряжения</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Страница с карточками предметов, описанием характеристик и адаптивной сеткой.
+              </p>
+            </div>
+            <a href="#contacts" class="mt-6 inline-block text-sm font-medium text-indigo-400 hover:text-indigo-300">
+              Запросить демо →
+            </a>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900 p-6">
+            <div>
+              <span class="text-xs font-medium text-indigo-400">Учебный проект</span>
+              <h3 class="mt-2 text-lg font-bold text-white">Расписание занятий</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Наглядная таблица уроков и временных слотов с удобной читаемостью на экране.
+              </p>
+            </div>
+            <a href="#contacts" class="mt-6 inline-block text-sm font-medium text-indigo-400 hover:text-indigo-300">
+              Запросить демо →
+            </a>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900 p-6">
+            <div>
+              <span class="text-xs font-medium text-indigo-400">Интерфейс</span>
+              <h3 class="mt-2 text-lg font-bold text-white">Консольный тренажер</h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-400">
+                Визуализация базовых алгоритмов и циклов в понятном веб-представлении.
+              </p>
+            </div>
+            <a href="#contacts" class="mt-6 inline-block text-sm font-medium text-indigo-400 hover:text-indigo-300">
+              Запросить демо →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Контакты -->
+    <section id="contacts" class="border-t border-slate-800/70">
+      <div class="mx-auto max-w-5xl px-4 py-16">
+        <div class="flex flex-col items-start justify-between gap-6 rounded-2xl border border-slate-800 bg-slate-900 p-8 sm:flex-row sm:items-center">
+          <div>
+            <h2 class="text-2xl font-bold text-white">Контакты</h2>
+            <p class="mt-2 text-sm text-slate-400">
+              Открыт к обратной связи, учебным задачам и совместным проектам.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="mailto:example@mail.com" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-indigo-500 transition">
+              Email
+            </a>
+            <a href="https://discord.com" target="_blank" rel="noreferrer" class="rounded-xl border border-slate-700 px-4 py-2.5 text-sm font-medium text-slate-200 hover:bg-slate-800 transition">
+              Discord
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+    © 2026 Портфолио. Собрано на HTML и Tailwind CSS.
+  </footer>
+
+</body>
+</html>
